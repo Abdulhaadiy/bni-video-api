@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: bni-video-api
+    runtime: node
+    buildCommand: npm install && npm install -g @higgsfield/cli
+    startCommand: node index.js
+    envVars:
+      - key: FAL_API_KEY
+        sync: false
+      - key: HIGGSFIELD_TOKEN
+        sync: false
