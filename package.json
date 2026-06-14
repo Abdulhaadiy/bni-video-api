@@ -1,0 +1,9 @@
+{
+  "name": "bni-video-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": "20.x" },
+  "dependencies": { "express": "^4.18.2" }
+}
